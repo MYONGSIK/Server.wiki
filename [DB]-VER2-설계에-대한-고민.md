@@ -26,4 +26,5 @@ enum 값으로 사용되는 모든 데이터들이 가장 큰 고민이었습니
 - 참고 사이트
 
 [JPA를 사용할 때 공통코드 테이블 설계](https://www.inflearn.com/questions/29286/%EA%B3%B5%ED%86%B5-%EC%BD%94%EB%93%9C-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%9D%84-%EC%9A%B4%EC%98%81-%ED%95%A0-%EA%B2%BD%EC%9A%B0-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%8A%94%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C%EC%9A%94) <br/>
-[공통코드 테이블 설계하기](https://tech.socarcorp.kr/dev/2021/08/17/common-code-management.html)
+[쏘카에서 공통코드 테이블을 적용한 후기](https://tech.socarcorp.kr/dev/2021/08/17/common-code-management.html)  <br/>
+[공통코드 테이블 설계하기](https://blog.b2en.com/366)
