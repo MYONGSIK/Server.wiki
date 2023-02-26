@@ -19,6 +19,6 @@ Jenkins는 여러 노드에서 분산 빌드를 지원하고, Github Actions는 
 
 <br>
 
-# 그렇다면 Jenkins가 Github Action보다 나은가?
+# 그렇다면 Github Action이 Jenkins 보다 나은가?
 그건 아니다. 각각의 장단점이 존재하며 Jenkins는 더 많은 커스터마이징이 가능한 도구이고, Github Actions는 Github와 밀접하게 통합된 도구이다. 또한, Jenkins는 무료로 사용할 수 있지만 서버를 직접 관리해야합니다. 반면, Github Actions는 무료로 사용할 수 있지만 더 많은 자원을 사용하면 비용이 발생한다.
 
