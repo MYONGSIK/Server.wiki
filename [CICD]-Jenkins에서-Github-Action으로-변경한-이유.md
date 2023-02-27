@@ -15,6 +15,7 @@ ver 1.0에는 서버 리포지토리가 private로 Github Action을 사용할 �
 
 
 3. Github와 이식성
+
 Jenkins는 여러 노드에서 분산 빌드를 지원하고, Github Actions는 Github에서 호스팅되므로 Github Actions를 사용하면 별도의 서버를 관리할 필요가 없다. 또한, Github에서 형상관리가 이루어지기에 민감한 정보가 포함된 yml 파일 관리에 용이하다.
 
 <br>
