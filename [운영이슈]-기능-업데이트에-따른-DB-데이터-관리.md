@@ -59,7 +59,9 @@ null을 허용한 이유는 프론트엔드와 동시에 업데이트가 이루�
 로직 작성에서 마주했던 이슈는 아래와 같습니다.
 
 1. url encoding
+
 가게명이 한글로 되어 있고, 띄어쓰기가 포함되어 있는 경우가 있다보니 encoding 이슈가 발생했습니다. 이는 아래 코드를 추가함으로써 해결하였습니다.
+
 ```` bash
 String pass = URLEncoder.encode(store.getName(), "UTF-8");
 
